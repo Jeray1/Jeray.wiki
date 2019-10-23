@@ -61,13 +61,13 @@ este comando sirve para acceder a un repositorio de forma remota
 
 git remote add "nombre que quieras usar" "link"
 
-### * pull
+### * Pull
 
 Este comando baja los archivos del repositorio a tu pc local.
 
 git pull origin master
 
-### * push
+### * Push
 
 este comando sube los archivos locales al repositorio de la nube
 
@@ -79,13 +79,13 @@ este coamndo baja los archivos del repositorio remoto y hace un merge para ver s
 
 git fetch "nombre repositorio"
 
-### * clone
+### * Clone
 
 este comando clona un repositorio remoto en el repositorio local **WARNING** Esto puede causar errores en la rama master, si no se hace de forma adecuada. mejor usar pull.
 
 git clone "enlace repositorio remoto"
 
-### * remove
+### * Remove
 
 este comando borra un archivo del repositorio
 
@@ -103,19 +103,19 @@ Este comando te permite volver atras, a un commit anterior.
 
 ## 2.comandos linux
 
-### * nano
+### * Nano
 
 con este comando llamamos al gestor de texto de linux, para crear y editar ficheros o archivos.
 
 nano "nombre archivo"
 
-### * cd
+### * Cd
 
 con este comando te mueves entre directorios
 
 cd "directorio al que quieres moverte"
 
-### * ls
+### * Ls
 
 permite ver la rama de ficheros de el directorio en el que estas
 
