@@ -7,7 +7,9 @@ En esta wiki recopilaremos información sobre la sintaxis utilizada en git, Se u
 
 ### Init
 
-Este comando sirve para iniciar el repositorio. **IMPORTANTE** Debe ser el primer comando en utilizarse.
+Este comando sirve para iniciar el repositorio. 
+
+**IMPORTANTE** Debe ser el primer comando en utilizarse.
 
 git init
 
@@ -28,7 +30,9 @@ git Add  "Nombre archivo" | * para añadir todos los ficheros.
 El comando commit se utiliza para crear un punto de guardado del repositorio que estas utilizando, los archivos añadidos previamente serán guardados en la memoria.
 
 Git commit -m "nombre del commit"  este comando guarda los cambios de los archivos ya añadidos con add.
+
 Git commit -am "nombre del commit" este comando añade los archuivos y luego los guarda.
+
 git commit --amend con este comando cambias el nombre del ultimo commit.
 
 ### Log
@@ -36,6 +40,7 @@ git commit --amend con este comando cambias el nombre del ultimo commit.
 Este comando te permite ver el historial de los commits realizados
 
 git log muestra los logs con toda su informacion.
+
 git log --oneline muestra los logs resumidos en 1 linea
 
 ### Branch 
@@ -43,6 +48,7 @@ git log --oneline muestra los logs resumidos en 1 linea
 con este comando puedes crear ramas en el repositorio, para trabajar de manera mas ordenada entre varios usuarios.
 
 Git branch "nombre de la rama"
+
 Git branch -d "nombre de la rama"
 
 ### Checkout
@@ -83,7 +89,9 @@ git fetch "nombre repositorio"
 
 ### Clone
 
-este comando clona un repositorio remoto en el repositorio local **WARNING** Esto puede causar errores en la rama master, si no se hace de forma adecuada. mejor usar pull.
+este comando clona un repositorio remoto en el repositorio local. 
+
+**WARNING** Esto puede causar errores en la rama master, si no se hace de forma adecuada. mejor usar pull.
 
 git clone "enlace repositorio remoto"
 
@@ -130,4 +138,5 @@ ls -la
 ### .gitignore
 
 es un fichero que sirve para ignorar archivos del repositorio.
+
 **WARNING:** el archivo .gitignore se debe crear con un gestor de texto como nano o cat.
