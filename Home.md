@@ -3,7 +3,7 @@
 
 En esta wiki recopilaremos información sobre la sintaxis utilizada en git, Se utilizara como guía a la hora de creación y utilización de ficheros basados en git.
 
-## 1.Comandos Git
+## 1. Comandos Git
 
 ### Init
 
@@ -102,7 +102,7 @@ Este comando te permite volver atras, a un commit anterior.
 2. mixed: como el soft pero tambien borra las referencias
 3. Hard: Vuelves a un commit anterior pero borra los ficheros que ayas añadido desde ese punto.
 
-## 2.comandos linux
+## 2. comandos linux
 
 ### Nano
 
@@ -124,7 +124,7 @@ ls
 ls -la
 
 
-## 3.Ficheros de Git
+## 3. Ficheros de Git
 
 ### .gitignore
 
