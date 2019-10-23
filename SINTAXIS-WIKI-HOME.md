@@ -130,6 +130,7 @@ cd "directorio al que quieres moverte"
 permite ver la rama de ficheros de el directorio en el que estas
 
 ls
+
 ls -la
 
 
