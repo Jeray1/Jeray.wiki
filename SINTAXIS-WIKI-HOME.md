@@ -42,8 +42,8 @@ git log --oneline muestra los logs resumidos en 1 linea
 
 con este comando puedes crear ramas en el repositorio, para trabajar de manera mas ordenada entre varios usuarios.
 
-Git Branch "nombre de la rama"
-git branch -d "nombre de la rama"
+Git branch "nombre de la rama"
+Git branch -d "nombre de la rama"
 
 ### Checkout
 
