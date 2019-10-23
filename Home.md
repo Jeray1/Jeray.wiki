@@ -1,5 +1,6 @@
 # Sintaxis Wiki 
 
+
 En esta wiki recopilaremos información sobre la sintaxis utilizada en git, Se utilizara como guía a la hora de creación y utilización de ficheros basados en git.
 
 ## 1.Comandos Git
@@ -129,11 +130,3 @@ ls -la
 
 es un fichero que sirve para ignorar archivos del repositorio.
 **WARNING:** el archivo .gitignore se debe crear con un gestor de texto como nano o cat.
-
-
-
-
-
-
-
-
