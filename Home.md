@@ -37,6 +37,10 @@ Este comando te permite ver el historial de los commits realizados
 git log muestra los logs con toda su informacion.
 git log --oneline muestra los logs resumidos en 1 linea
 
+### tag
+
+
+
 ### Branch 
 
 con este comando puedes crear ramas en el repositorio, para trabajar de manera mas ordenada entre varios usuarios.
@@ -49,10 +53,90 @@ con este comando cambiamos de rama
 
 git Checkout "nombre de la rama"
 
+### Merge
+
+este comando junta el trabajo realizado en la rama con el de otra
+
+git merge "rama1" "rama2"
+
 ### Remote
+
+este comando sirve para acceder a un repositorio de forma remota
+
+git remote add "nombre que quieras usar" "link"
+
 ### pull
+
+Este comando baja los archivos del repositorio a tu pc local.
+
+git pull origin master
+
 ### push
+
+este comando sube los archivos locales al repositorio de la nube
+
+git push origin master
+
+### fetch
+
+este coamndo baja los archivos del repositorio remoto y hace un merge para ver si ocasiona conflicto con el local
+
+git fetch "nombre repositorio"
+
+## clone
+
+este comando clona un repositorio remoto en el repositorio local **WARNING** Esto puede causar errores en la rama master, si no se hace de forma adecuada. mejor usar pull.
+
+git clone "enlace repositorio remoto"
+
 ### remove
+
+este comando borra un archivo del repositorio
+
+git rm "nombre del archivo"
+
+### Reset
+
+Este comando te permite volver atras, a un commit anterior.
+
+**Diferentes formas de hacerlo**
+
+1. soft: vuelves a un commit anterior pero sin borrar ningun fichero.
+2. mixed: como el soft pero tambien borra las referencias
+3. Hard: Vuelves a un commit anterior pero borra los ficheros que ayas añadido desde ese punto.
+
+## comandos linux
+
+### nano
+
+con este comando llamamos al gestor de texto de linux, para crear y editar ficheros o archivos.
+
+nano "nombre archivo"
+
+### cd
+
+con este comando te mueves entre directorios
+
+cd "directorio al que quieres moverte"
+
+### ls
+
+permite ver la rama de ficheros de el directorio en el que estas
+
+ls
+ls -la
+
+
+## Ficheros de Git
+
+### .gitignore
+
+es un fichero que sirve para ignorar archivos del repositorio.
+**WARNING:** el archivo .gitignore se debe crear con un gestor de texto como nano o cat.
+
+
+
+
 
 
 
