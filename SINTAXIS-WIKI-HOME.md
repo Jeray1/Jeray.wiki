@@ -91,7 +91,7 @@ git fetch "nombre repositorio"
 
 este comando clona un repositorio remoto en el repositorio local. 
 
-**WARNING** Esto puede causar errores en la rama master, si no se hace de forma adecuada. mejor usar pull.
+**WARNING:** Esto puede causar errores en la rama master, si no se hace de forma adecuada. mejor usar pull.
 
 git clone "enlace repositorio remoto"
 
