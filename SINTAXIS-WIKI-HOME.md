@@ -29,9 +29,9 @@ git Add  "Nombre archivo" | * para añadir todos los ficheros.
 
 El comando commit se utiliza para crear un punto de guardado del repositorio que estas utilizando, los archivos añadidos previamente serán guardados en la memoria.
 
-Git commit -m "nombre del commit"  este comando guarda los cambios de los archivos ya añadidos con add.
+git commit -m "nombre del commit"  este comando guarda los cambios de los archivos ya añadidos con add.
 
-Git commit -am "nombre del commit" este comando añade los archuivos y luego los guarda.
+git commit -am "nombre del commit" este comando añade los archuivos y luego los guarda.
 
 git commit --amend con este comando cambias el nombre del ultimo commit.
 
